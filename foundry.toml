@@ -1,0 +1,18 @@
+[profile.default]
+src = "contracts"
+test = "test"
+out = "out"
+cache_path = "cache"
+solc_version = "0.8.28"
+evm_version = "paris"
+optimizer = true
+optimizer_runs = 200
+bytecode_hash = "none"
+remappings = ["@openzeppelin/contracts/=vendor/openzeppelin-contracts/"]
+
+match_path = "test/NanoSecurity.t.sol"
+
+[profile.shanghai]
+evm_version = "shanghai"
+out = "out-shanghai"
+cache_path = "cache-shanghai"

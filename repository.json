@@ -1,0 +1,9 @@
+{
+  "name": "nanoSOL",
+  "role": "Solidity contracts and Solidity fixtures; no JavaScript or TypeScript source",
+  "compiler": "solc 0.8.28",
+  "evm": "paris",
+  "openzeppelin": "5.0.2 vendored",
+  "native_consumers": "ABI and bytecode releases are consumed by blockchain-nano; their source SHA-256 must match the corresponding Solidity source.",
+  "test_runner": "Foundry"
+}

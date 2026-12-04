@@ -1,0 +1,18 @@
+[
+  {
+    "contract": "NanoStaking",
+    "profile": "out",
+    "source_sha256": "4273d4738e5224166045a9b38f2199ead86d6e20c25552d51d1868954ca71f5c",
+    "artifact_sha256": "badb2f66567c72ec068217700c8ec209874292fb658f372ea537b1d4654379b4",
+    "abi_identical": true,
+    "bytecode_identical": true
+  },
+  {
+    "contract": "WrappedNano",
+    "profile": "out-shanghai",
+    "source_sha256": "d8ebf59077115a39e7abf30e795d32bfdb85993ea47a6f36a15e2efc5dee0e73",
+    "artifact_sha256": "91e93653f0a2883c1e14c9ccf79c94216141851e522165fcdc1157228ebaa955",
+    "abi_identical": true,
+    "bytecode_identical": true
+  }
+]
