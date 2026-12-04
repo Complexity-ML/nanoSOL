@@ -2,8 +2,8 @@
   {
     "contract": "NanoStaking",
     "profile": "out",
-    "source_sha256": "4273d4738e5224166045a9b38f2199ead86d6e20c25552d51d1868954ca71f5c",
-    "artifact_sha256": "badb2f66567c72ec068217700c8ec209874292fb658f372ea537b1d4654379b4",
+    "source_sha256": "c91093228cf5f62f7f31bb151e8dae4a7d1d3f4ad54c5830236921f83c135ddf",
+    "artifact_sha256": "c7df32a5d57f20ddeb044f50ca0fec55d69b475c88c2c6f1b3839bcceb8297de",
     "abi_identical": true,
     "bytecode_identical": true
   },
