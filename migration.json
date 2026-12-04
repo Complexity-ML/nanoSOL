@@ -18,90 +18,6 @@
       "destination_sha256": "d8ebf59077115a39e7abf30e795d32bfdb85993ea47a6f36a15e2efc5dee0e73"
     },
     {
-      "source": "contracts/bridge-v2/API.sol",
-      "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
-      "destination": "contracts/bridge-v2/API.sol",
-      "source_sha256": "0a1b758856984dc64ad13328aab6eb70d8a7f939d6cd673fdf322952245e911d",
-      "destination_sha256": "0a1b758856984dc64ad13328aab6eb70d8a7f939d6cd673fdf322952245e911d"
-    },
-    {
-      "source": "contracts/bridge-v2/BaseInventory.sol",
-      "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
-      "destination": "contracts/bridge-v2/BaseInventory.sol",
-      "source_sha256": "495d3b1399b47f01d2560119e2d1ad8b002df106a07f1e041ec192657c6db32b",
-      "destination_sha256": "495d3b1399b47f01d2560119e2d1ad8b002df106a07f1e041ec192657c6db32b"
-    },
-    {
-      "source": "contracts/bridge-v2/Endpoint.sol",
-      "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
-      "destination": "contracts/bridge-v2/Endpoint.sol",
-      "source_sha256": "d1dcdbf349282700b080a083fa51d61c6f7016e63391c8ee1a2661310e35dcce",
-      "destination_sha256": "d1dcdbf349282700b080a083fa51d61c6f7016e63391c8ee1a2661310e35dcce"
-    },
-    {
-      "source": "contracts/bridge-v2/NativeReserve.sol",
-      "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
-      "destination": "contracts/bridge-v2/NativeReserve.sol",
-      "source_sha256": "c335c1a85724a6e9b5d2750f1e6a8edb4aa3de7debc626652cb0cb4ce9618563",
-      "destination_sha256": "c335c1a85724a6e9b5d2750f1e6a8edb4aa3de7debc626652cb0cb4ce9618563"
-    },
-    {
-      "source": "contracts/bridge/API.sol",
-      "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
-      "destination": "contracts/bridge/API.sol",
-      "source_sha256": "1df87015db8f008845b05d66451072d7e698376d8679494ba2dc6f743fa7cf3e",
-      "destination_sha256": "1df87015db8f008845b05d66451072d7e698376d8679494ba2dc6f743fa7cf3e"
-    },
-    {
-      "source": "contracts/bridge/BaseBridgeEndpoint.sol",
-      "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
-      "destination": "contracts/bridge/BaseBridgeEndpoint.sol",
-      "source_sha256": "8329f02ccd7a5ad9a532547cc433886714c246dbfae2592b7090d96798acedb2",
-      "destination_sha256": "8329f02ccd7a5ad9a532547cc433886714c246dbfae2592b7090d96798acedb2"
-    },
-    {
-      "source": "contracts/bridge/CanonicalEscrow.sol",
-      "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
-      "destination": "contracts/bridge/CanonicalEscrow.sol",
-      "source_sha256": "db0f7de0d14c65203ac257ad7c5778cf5f061656f77a2ade1e43806716f10017",
-      "destination_sha256": "db0f7de0d14c65203ac257ad7c5778cf5f061656f77a2ade1e43806716f10017"
-    },
-    {
-      "source": "contracts/bridge/MintBurnGateway.sol",
-      "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
-      "destination": "contracts/bridge/MintBurnGateway.sol",
-      "source_sha256": "5d88bf15f9058e0ec048e4751d2787774654cca6f4c141c63cad873a0a0c0bea",
-      "destination_sha256": "5d88bf15f9058e0ec048e4751d2787774654cca6f4c141c63cad873a0a0c0bea"
-    },
-    {
-      "source": "tests/contracts/InventoryV2Cases.sol",
-      "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
-      "destination": "test/fixtures/InventoryV2Cases.sol",
-      "source_sha256": "a70f85609ed50c49a22baa94f7cc3348a8616e94efb002b4cf965993950906c1",
-      "destination_sha256": "a70f85609ed50c49a22baa94f7cc3348a8616e94efb002b4cf965993950906c1"
-    },
-    {
-      "source": "tests/contracts/InventoryV2Harness.sol",
-      "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
-      "destination": "test/fixtures/InventoryV2Harness.sol",
-      "source_sha256": "76b916a75827965f1095f5646617ee6ab4481a9166126ad958255c49b87cbebc",
-      "destination_sha256": "76b916a75827965f1095f5646617ee6ab4481a9166126ad958255c49b87cbebc"
-    },
-    {
-      "source": "tests/contracts/InventoryV2MultiClientCases.sol",
-      "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
-      "destination": "test/fixtures/InventoryV2MultiClientCases.sol",
-      "source_sha256": "295e089e74a6cfcdfe874873e484c29f24b708693d114074894b0b0885a54350",
-      "destination_sha256": "295e089e74a6cfcdfe874873e484c29f24b708693d114074894b0b0885a54350"
-    },
-    {
-      "source": "tests/contracts/InventoryV2TermsCases.sol",
-      "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
-      "destination": "test/fixtures/InventoryV2TermsCases.sol",
-      "source_sha256": "022c35e104a61321c1d16f47750e363b25cb4f00c55e0b81108f7e37fc523610",
-      "destination_sha256": "022c35e104a61321c1d16f47750e363b25cb4f00c55e0b81108f7e37fc523610"
-    },
-    {
       "source": "tests/contracts/SafeTokenUser.sol",
       "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
       "destination": "test/fixtures/SafeTokenUser.sol",
@@ -1136,13 +1052,6 @@
       "destination": "vendor/openzeppelin-contracts/vendor/compound/ICompoundTimelock.sol",
       "source_sha256": "94caa77588265fd0dd8d58bd687ab2845e5e3858557cd575a4c8bdbb3892d666",
       "destination_sha256": "94caa77588265fd0dd8d58bd687ab2845e5e3858557cd575a4c8bdbb3892d666"
-    },
-    {
-      "source": "tests/hardhat/contracts/BridgeHarness.sol",
-      "source_commit": "9a900210eddd85dc58ef62c4f8ac5e185ca277a4",
-      "destination": "test/hardhat/BridgeHarness.sol",
-      "source_sha256": "0d6facf6cb976e04c8ac510eb0be930e06b2906b7db53529d5df3840befef992",
-      "destination_sha256": "d7744666f92ddd7017ad9a0ddc021750d7ae5e7f9a2a2e49dc23ee0204040aec"
     },
     {
       "source": "tests/hardhat/contracts/DeveloperFlashBorrower.sol",
