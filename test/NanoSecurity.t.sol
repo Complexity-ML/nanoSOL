@@ -65,4 +65,25 @@ contract NanoSecurityTest {
         vm.roll(104); vm.prank(validator); registry.withdrawStake();
         require(validator.balance == 9000 ether && registry.getStake(validator) == 0 && address(registry).balance == 11000 ether, "refund principal only");
     }
+    function testValidatorCapCountsExitingUntilWithdrawal() external {
+        NanoStaking registry = staking(); uint256 cap = registry.MAX_VALIDATORS();
+        vm.roll(2);
+        for (uint256 i = 1; i < cap; ++i) { address who = vm.addr(1000 + i); vm.deal(who, 10000 ether); vm.prank(who); registry.registerValidator{value: 10000 ether}(); }
+        require(registry.getValidatorCount() == cap, "filled");
+        address late = vm.addr(999); vm.deal(late, 10000 ether);
+        vm.expectRevert(); vm.prank(late); registry.registerValidator{value: 10000 ether}();
+        // Exit, penalty and stake top-up stay available at the cap.
+        uint256 key = 1001; address member = vm.addr(key);
+        NanoStaking.Vote memory a = signed(registry, key, keccak256("block a"));
+        NanoStaking.Vote memory b = signed(registry, key, keccak256("block b"));
+        vm.roll(3); registry.reportDoubleVote(a, b);
+        vm.deal(member, 1000 ether); vm.prank(member); registry.addStake{value: 1000 ether}();
+        vm.prank(member); registry.requestExit();
+        // An exiting entry still holds its slot until withdrawal.
+        vm.expectRevert(); vm.prank(late); registry.registerValidator{value: 10000 ether}();
+        vm.roll(200); vm.prank(member); registry.withdrawStake();
+        require(registry.getValidatorCount() == cap - 1, "slot freed");
+        vm.prank(late); registry.registerValidator{value: 10000 ether}();
+        require(registry.getValidatorCount() == cap && registry.isValidator(late), "freed slot reused");
+    }
 }

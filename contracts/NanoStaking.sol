@@ -7,6 +7,10 @@ contract NanoStaking {
     uint256 public constant MIN_STAKE = 10_000 ether;
     uint256 public constant LOCK_BLOCKS = 100;
     uint256 public constant EVIDENCE_BLOCKS = 100;
+    /// @notice Bound on retained registry entries, including exiting validators until they withdraw.
+    /// @dev Sized from the measured cost of the native C++ registry sync (~7.3k gas and ~80 ms
+    /// per 1000 entries with 100-entry pages). Genesis stakingQueryRules v3 must carry the same value.
+    uint256 public constant MAX_VALIDATORS = 1000;
     uint256 private constant HALF_ORDER = 0x7fffffffffffffffffffffffffffffff5d576e7357a4501ddfe92f46681b20a0;
     bytes32 public genesisHash;
     uint256 public chainId;
@@ -36,6 +40,8 @@ contract NanoStaking {
     function registerValidator() external payable nonReentrant { _register(msg.sender, msg.value); }
     function _register(address who, uint256 amount) private {
         require(amount >= MIN_STAKE, "stake below minimum"); require(positions[who] == 0, "already registered");
+        // Every retained entry counts; withdrawStake() frees the slot. Exits, penalties and withdrawals never check it.
+        require(validators.length < MAX_VALIDATORS, "validator limit reached");
         deposits[who] = Deposit(amount, block.number, block.number + LOCK_BLOCKS, 0, true);
         validators.push(who); positions[who] = validators.length; ++activeValidators;
         emit Registered(who, amount, block.number + LOCK_BLOCKS);
